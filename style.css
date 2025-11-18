@@ -1,0 +1,229 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* TOPO */
+.topbar {
+  background: #c60021;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 30px;
+}
+
+.logo-img {
+  height: 70px;
+}
+
+.topbar-text h1 {
+  margin: 0;
+  font-size: 26px;
+}
+.topbar-text p {
+  margin: 3px 0;
+}
+
+/* LAYOUT GERAL */
+.layout {
+  display: flex;
+}
+
+/* MENU LATERAL */
+.sidebar {
+  width: 220px;
+  background: #1a2b50;
+  min-height: 100vh;
+  padding-top: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #243a6b;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.content {
+  flex: 1;
+  padding: 20px 30px;
+}
+
+/* CABEÇALHO DE CADA PÁGINA */
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* BOTÃO ADICIONAR */
+.btn-add {
+  background: #c60021;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+.btn-add:hover {
+  background: #a0001b;
+}
+
+#form-estoque {
+  background: #f8f8f8;
+  padding: 15px;
+  border-radius: 8px;
+  width: 60%;
+}
+
+#form-estoque label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#form-estoque input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.save-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #0056b3;
+}
+#form-estoque {
+  background: #f8f8f8;
+  padding: 15px;
+  border-radius: 8px;
+  width: 60%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#form-estoque label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#form-estoque input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.save-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #0056b3;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+ /*#estoque.php */
+ table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+table thead {
+  background: #333;
+  color: #fff;
+}
+
+table th, table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.aberto {
+  background: #ffeb99;
+  color: #a67c00;
+}
+
+.status.andamento {
+  background: #9dd9ff;
+  color: #004f83;
+}
+
+.status.concluido {
+  background: #b4ffb4;
+  color: #006b00;
+}
+
+.btn-edit, .btn-del {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+}
